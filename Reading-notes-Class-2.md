@@ -1,0 +1,3 @@
+## Paired Programming
+
+* Paired programming is one of the most helpful things I have found through my time with codefellows so far. It is very beneficial to have a second pair of eyes and a new set of ideas for every project. Working with partners also helps you to learn the material better, especially since usually the two partners will have different understanding levels, and if one person can teach the other, both parties benefit.
